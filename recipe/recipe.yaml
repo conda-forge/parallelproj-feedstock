@@ -1,5 +1,5 @@
 context:
-  version: "2.0.2"
+  version: "3.0.0"
   python_min: "3.12"
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/KUL-recon-lab/parallelproj/archive/v${{ version }}.tar.gz
-  sha256: d5cc60f19ccee51385c1402f25cd6055113fe72f5b3e9dcde8f42f7a43fe4517
+  sha256: 19d7ef17d57c9477443b67038425d81753adeece50167ada98eaca6ec3204a70
 
 build:
   number: 0
